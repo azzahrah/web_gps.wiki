@@ -1,0 +1,4 @@
+1. Setting parkir, kegunaanya
+   - ada masalah dengan gps, jika kendaraan tidak bergerak selama x jam, yang disebabkan karena signal lost, atau satellite lock
+   - ada masalah dengan driver,
+
